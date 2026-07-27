@@ -1,0 +1,29 @@
+{
+	"name": "vite-plugin-si-optimizer",
+	"version": "1.0.0",
+	"description": "Preprocess Simple Icons' named imports to default imports",
+	"main": "index.js",
+	"types": "index.d.ts",
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./index.d.ts",
+			"default": "./index.js"
+		}
+	},
+	"keywords": [
+		"simple-icons",
+		"vite",
+		"vite-plugin"
+	],
+	"peerDependencies": {
+		"@icons-pack/svelte-simple-icons": ">=5",
+		"vite": ">=5"
+	},
+	"author": "t7ru",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/t7ru/vite-plugin-si-optimizer.git"
+	}
+}
